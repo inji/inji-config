@@ -618,33 +618,6 @@
       "proxy_token_endpoint": "https://${mosip.esignet.mock.host}/v1/esignet/oauth/v2/token",
       "qr_code_type": "OnlineSharing",
       "enabled": "true"
-    },
-    {
-      "issuer_id": "EudiTestIssuer",
-      "credential_issuer": "EudiTestIssuer",
-      "credential_issuer_host": "https://issuer.eudiw.dev",
-      "display": [
-        {
-          "name": "EUDI Test Issuer",
-          "language": "en",
-          "title": "Download EUDI test credentials",
-          "description": "PID / mDL from EUDI reference issuer",
-          "logo": {
-            "url": "https://inji.github.io/inji-config/logos/mosipid-logo.png",
-            "alt_text": "logo"
-          }
-        }
-      ],
-      "protocol": "OpenId4VCI",
-      "client_id": "<client id accepted by the EUDI authorization server>",
-      "client_alias": "<key alias in Mimoto oidckeystore.p12>",
-      "wellknown_endpoint": "https://issuer.eudiw.dev/.well-known/openid-credential-issuer",
-      "redirect_uri": "io.mosip.residentapp.inji://oauthredirect",
-      "token_endpoint": "https://<mimoto-host>/v1/mimoto/get-token/EudiTestIssuer",
-      "authorization_audience": "https://authorization.eudiw.dev/5d725b3c-6d42-448e-8bfd-1eff1fcf152d",
-      "proxy_token_endpoint": "https://authorization.eudiw.dev/5d725b3c-6d42-448e-8bfd-1eff1fcf152d/token",
-      "qr_code_type": "OnlineSharing",
-      "enabled": "true"
     }
   ]
 }
