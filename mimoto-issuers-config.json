@@ -388,6 +388,32 @@
       "enabled": "true",
       "credential_issuer": "TruckPass",
       "credential_issuer_host": "https://injicertify-truckpass.dev-int-inji.mosip.net"
+    },
+    {
+      "issuer_id": "MockMdocStatus",
+      "credential_issuer": "MockMdocStatus",
+      "credential_issuer_host": "https://nikola-centonical-jere.ngrok-free.dev/v1",
+      "display": [
+        {
+          "name": "Mock mDL status list",
+          "logo": {
+            "url": "https://mosip.github.io/inji-config/logos/mosipid-logo.png",
+            "alt_text": "Mock mDL"
+          },
+          "title": "Mobile Driving License",
+          "description": "mDoc with a token status list",
+          "language": "en"
+        }
+      ],
+      "protocol": "OpenId4VCI",
+      "client_id": "mpartner-default-mimoto-mdl-released-oidc",
+      "client_alias": "mpartner-default-mimoto-mdl-released-oidc",
+      "wellknown_endpoint": "https://nikola-centonical-jere.ngrok-free.dev/v1/.well-known/openid-credential-issuer",
+      "authorization_audience": "https://nikola-centonical-jere.ngrok-free.dev/v1/as/token",
+      "token_endpoint": "https://api.dev-int-inji.mosip.net/v1/mimoto/get-token/MockMdocStatus",
+      "qr_code_type": "OnlineSharing",
+      "enabled": "true",
+      "credential_issuer_host": "https://nikola-centonical-jere.ngrok-free.dev/v1"
     }
   ]
 }
