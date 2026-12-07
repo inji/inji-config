@@ -97,6 +97,17 @@
       ],
       "jwks_uri": "https://unenvying-oleta-shrinkingly.ngrok-free.dev/.well-known/jwks.json",
       "allow_unsigned_request": true
+    },
+    {
+      "client_id": "conformance-test-client",
+      "redirect_uris": [
+        "https://rectify-supreme-bargraph.ngrok-free.dev/test/a/prereg/callback"
+      ],
+      "response_uris": [
+        "https://rectify-supreme-bargraph.ngrok-free.dev/test/a/prereg/responseuri"
+      ],
+      "allow_unsigned_request": true,
+      "spec_version": "v1"
     }
   ]
 }
