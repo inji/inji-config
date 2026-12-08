@@ -287,13 +287,13 @@
       "credential_issuer_host": "https://${mosip.injicertify.photoid.host}",
       "display": [
         {
-          "name": "Department of Digital Identity",
-          "logo": {
+          "name": "Photo ID (Mdoc) Issuer",
+           "logo": {
             "url": "https://inji.github.io/inji-config/logos/mosipid-logo.png",
             "alt_text": "mosip-logo"
           },
-          "title": "Photo ID",
-          "description": "Download Photo ID",
+          "title": "Photo ID (Mdoc)",
+          "description": "Download Photo ID (Mdoc)",
           "language": "en"
         }
       ],
