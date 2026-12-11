@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 630">
   <defs>
+    <style><![CDATA[g[data-driving-privilege-1=""] { display: none; }]]></style>
+    <style><![CDATA[g[data-driving-privilege-2=""] { display: none; }]]></style>
     <clipPath id="card"><rect width="1000" height="630" rx="32"/></clipPath>
     <clipPath id="photo"><rect x="44" y="132" width="216" height="276" rx="8"/></clipPath>
     <clipPath id="f1"><rect x="300" y="136" width="490" height="44"/></clipPath>
@@ -106,14 +108,18 @@
       <text x="314" y="529" font-size="20" font-weight="700" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/0/vehicle_category_code}}</text>
       <text x="360" y="516" font-size="9.5" letter-spacing="1" fill="#8A6874">VALID TO(YYYY-MM-DD)</text>
       <text x="360" y="536" font-size="13" font-weight="600" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/0/expiry_date}}</text>
-      <rect x="470" y="494" width="160" height="56" rx="6" fill="#FFFFFF" fill-opacity="0.55" stroke="#D4B7C1"/>
-      <text x="484" y="529" font-size="20" font-weight="700" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/1/vehicle_category_code}}</text>
-      <text x="530" y="516" font-size="9.5" letter-spacing="1" fill="#8A6874">VALID TO(YYYY-MM-DD)</text>
-      <text x="530" y="536" font-size="13" font-weight="600" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/1/expiry_date}}</text>
-      <rect x="640" y="494" width="160" height="56" rx="6" fill="#FFFFFF" fill-opacity="0.55" stroke="#D4B7C1"/>
-      <text x="654" y="529" font-size="20" font-weight="700" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/2/vehicle_category_code}}</text>
-      <text x="700" y="516" font-size="9.5" letter-spacing="1" fill="#8A6874">VALID TO(YYYY-MM-DD)</text>
-      <text x="700" y="536" font-size="13" font-weight="600" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/2/expiry_date}}</text>
+      <g data-driving-privilege-1="{{/claims/org.iso.18013.5.1/driving_privileges/1/vehicle_category_code}}">
+        <rect x="470" y="494" width="160" height="56" rx="6" fill="#FFFFFF" fill-opacity="0.55" stroke="#D4B7C1"/>
+        <text x="484" y="529" font-size="20" font-weight="700" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/1/vehicle_category_code}}</text>
+        <text x="530" y="516" font-size="9.5" letter-spacing="1" fill="#8A6874">VALID TO(YYYY-MM-DD)</text>
+        <text x="530" y="536" font-size="13" font-weight="600" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/1/expiry_date}}</text>
+      </g>
+      <g data-driving-privilege-2="{{/claims/org.iso.18013.5.1/driving_privileges/2/vehicle_category_code}}">
+        <rect x="640" y="494" width="160" height="56" rx="6" fill="#FFFFFF" fill-opacity="0.55" stroke="#D4B7C1"/>
+        <text x="654" y="529" font-size="20" font-weight="700" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/2/vehicle_category_code}}</text>
+        <text x="700" y="516" font-size="9.5" letter-spacing="1" fill="#8A6874">VALID TO(YYYY-MM-DD)</text>
+        <text x="700" y="536" font-size="13" font-weight="600" fill="#2B1820">{{/claims/org.iso.18013.5.1/driving_privileges/2/expiry_date}}</text>
+      </g>
     <rect x="829" y="135" width="134" height="134" rx="8" fill="#3A1522" opacity="0.12"/>
     <rect x="826" y="132" width="134" height="134" rx="8" fill="#FFFFFF" stroke="#D4B7C1"/>
     <image id="qrCodeImage" xlink:href="{{/qrCodeImage}}" x="833" y="139" width="120" height="120" preserveAspectRatio="xMidYMid meet"/>
