@@ -72,11 +72,11 @@
     <text x="400" y="296" font-size="11" letter-spacing="1" fill="#5D7395">ISSUING COUNTRY</text>
     <text x="400" y="326" font-size="20" font-weight="700" fill="#13264A" clip-path="url(#f4)">{{/claims/eu.europa.ec.eudi.hiid.1/issuing_country}}</text>
     <line x1="400" y1="334" x2="700" y2="334" stroke="#B7C8E2" stroke-width="1"/>
-    <text x="44" y="370" font-size="11" letter-spacing="1" fill="#5D7395">ISSUED</text>
+    <text x="44" y="370" font-size="11" letter-spacing="1" fill="#5D7395">ISSUED(YYYY-MM-DD)</text>
     <text x="44" y="400" font-size="20" font-weight="700" fill="#13264A" clip-path="url(#f5)">{{/claims/eu.europa.ec.eudi.hiid.1/issuance_date}}</text>
     <line x1="44" y1="408" x2="344" y2="408" stroke="#B7C8E2" stroke-width="1"/>
     <text x="400" y="370" font-size="12" font-weight="700" fill="#1F4F8F">9.</text>
-    <text x="426" y="370" font-size="11" letter-spacing="1" fill="#5D7395">EXPIRY DATE</text>
+    <text x="426" y="370" font-size="11" letter-spacing="1" fill="#5D7395">EXPIRY DATE(YYYY-MM-DD)</text>
     <text x="400" y="400" font-size="20" font-weight="700" fill="#1F4F8F" clip-path="url(#f6)">{{/claims/eu.europa.ec.eudi.hiid.1/expiry_date}}</text>
     <line x1="400" y1="408" x2="700" y2="408" stroke="#B7C8E2" stroke-width="1"/>
     <rect x="829" y="135" width="134" height="134" rx="8" fill="#0E2447" opacity="0.12"/>
