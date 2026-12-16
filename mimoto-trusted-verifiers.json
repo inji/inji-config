@@ -106,6 +106,7 @@
       "response_uris": [
         "https://rectify-supreme-bargraph.ngrok-free.dev/test/a/prereg/responseuri"
       ],
+      "jwks_uri": "https://raw.githubusercontent.com/alluhemanth/inji-config/refs/heads/dev-int/conformance-jwks.json",
       "allow_unsigned_request": true,
       "spec_version": "v1"
     },
