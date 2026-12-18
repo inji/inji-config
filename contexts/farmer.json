@@ -20,6 +20,16 @@
     "primaryCropType": "schema:Text",
     "secondaryCropType": "schema:Text",
     "face": "schema:Text",
-    "farmerID": "schema:Text"
+    "farmerID": "schema:Text",
+    "secondaryFullName": "schema:name",
+    "secondaryLanguage": "schema:Text",
+    "locationCode": "schema:Text",
+    "legalStatus": "schema:Text",
+    "countryOfIssuance": "schema:Text",
+    "claim169": {
+      "@id": "mosipid:claim169",
+      "@container": "@index",
+      "@type": "schema:Text"
+    }
   }
 }
