@@ -332,7 +332,7 @@
       "authorization_audience": "https://${mock.identity.esignet.host}/v1/esignet/oauth/v2/token",
       "token_endpoint": "https://${mosip.api.public.host}/v1/mimoto/get-token/Farmer",
       "proxy_token_endpoint": "https://${mock.identity.esignet.host}/v1/esignet/oauth/v2/token",
-      "qr_code_type": "OnlineSharing",
+      "qr_code_type": "EmbeddedVC",
       "enabled": "true"
     },
     {
